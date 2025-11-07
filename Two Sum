@@ -1,0 +1,13 @@
+Question:
+Given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target. 
+You may assume that each input has exactly one solution, and you may not use the same element twice. Return answers in any order.
+
+Simple Explation :
+Imagine you have list of prices and a specific amount of money you need to spend(your traget) ypu must Pick exactly two prices from the list that add up to your traget
+
+The trick is to pic a number and immediately figure out what the second number must be.
+
+1. Pick a number from a list 
+2. Calculate the 'complement' complement = Target - Current Number.
+3. Check if that complement number exist somewere in the list.
+4. if esist return the pair index of current number and complement number 
